@@ -4,7 +4,7 @@
 --primary: rgba(134, 31, 65, .85);
 --secondary: rgba(229, 117, 31, .85);
 --buttonHover: rgba(134, 31, 65, 1);
---smallButtonHover: rgba(0, 0, 0, .25);, .25);
+--smallButtonHover: rgba(0, 0, 0, .25);
 }
 
 html {
